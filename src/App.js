@@ -14,6 +14,7 @@ import QuizGame from "./QuizGame";
 function App() {
   return (
 
+    
     <>
       <BrowserRouter>
         <Routes>
